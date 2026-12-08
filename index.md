@@ -27,6 +27,15 @@ one safe and convenient:
 
 ## Installation
 
+From CRAN (version 0.1.0, published 2026-12-08):
+
+``` r
+
+install.packages("sharedimp")
+```
+
+Development version from GitHub:
+
 ``` r
 
 # install.packages("pak")
