@@ -1,6 +1,6 @@
 Package: sharedimp
 Title: Shared Predictive Importance via Fold-Internal Residualization
-Version: 0.1.0
+Version: 0.1.0.9000
 Authors@R:
     person(given = "Koki",
            family = "Tsuyuzaki",

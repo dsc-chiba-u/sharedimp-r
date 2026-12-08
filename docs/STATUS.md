@@ -1,7 +1,7 @@
 # sharedimp-r — work log and TODO
 
-Last updated: 2026-11-14 (spec §8.2 random-forest wording corrected after the
-experiments-side study; Python state `c082026`). This file records what has
+Last updated: 2026-12-08 (sharedimp 0.1.0 published on CRAN; Python state
+`c082026` as last observed on 2026-11-13). This file records what has
 been done, what was verified and how, and what remains, across the three
 sibling repositories. The algorithm itself is specified in
 `docs/specification.md`; this file is about project state.
@@ -93,12 +93,20 @@ sibling repositories. The algorithm itself is specified in
       0 errors / 0 warnings / 1 NOTE "New submission"; all exported Rd files
       have `\value`; `urlchecker` clean; `cran-comments.md` added, Rbuildignored;
       CI green on macOS / Windows / Ubuntu devel, release, oldrel-1).
-- [ ] Submit the tarball at https://cran.r-project.org/submit.html and
-      confirm the maintainer e-mail. Not done: win-builder / `rhub` runs,
-      spell check (`spelling` not installed). Tag `v0.1.0` only after CRAN
-      acceptance (the tag publishes semver Docker tags).
+- [x] First submission rejected (relative file URIs in README.md, fixed in
+      `0fddcba`); resubmitted; **accepted and published on CRAN 2026-12-08**
+      (https://CRAN.R-project.org/package=sharedimp, version 0.1.0; CRAN
+      check results OK on the first flavours reported). Tag `v0.1.0` set on
+      `0fddcba` on 2026-12-08; `DESCRIPTION` bumped to `0.1.0.9000`; README
+      CRAN badge and `install.packages("sharedimp")`; `CITATION.cff`
+      `repository-artifact` and `date-released`.
+- [ ] Watch https://cran.r-project.org/web/checks/check_results_sharedimp.html
+      for the remaining flavours (Windows, macOS, Solaris-like) over the next
+      days.
 - [ ] Add the SoftwareX DOI to `CITATION.cff`, `DESCRIPTION` (`Description`
       / `URL`) and README **only after** publication.
+- [ ] Optional: GitHub Release for `v0.1.0` with the CRAN tarball attached
+      (`../sharedimp_0.1.0.tar.gz`); not created yet.
 - [ ] Keep `docs/specification.md` as the single source of truth; any change
       must be mirrored in `sharedimp-py` (never edit that repo from here).
 
@@ -159,6 +167,7 @@ separate commit there (not done from here).
 | 2026-11-13 | Direction diagnostic out of v0.1 (R Pearson-on-difference vs Python Spearman-on-prediction differ). |
 | 2026-11-13 | Default metrics MSE / multinomial log loss; `on_error` default `"warn"`; both normative. |
 | 2026-11-13 | Docker: `rocker/r-ver` base (no Bioconductor); `latest` only from `main`; semver tags from `vX.Y.Z`; manual runs publish only from `main` or a tag. |
+| 2026-12-08 | sharedimp 0.1.0 on CRAN; `v0.1.0` tag on `0fddcba`; main continues as `0.1.0.9000`. |
 | 2026-11-14 | Spec §8.2: R `min_n = 5` = ranger `min.node.size = 5` (split nodes with > 5 rows, leaves may hold 1 row); closest scikit-learn definition `min_samples_split=6, min_samples_leaf=1`, not `min_samples_leaf=5`; R/Python forests declared non-equivalent (in-bag draws vs distinct rows, tie-breaking). Documentation only; R default learner unchanged (experiments proposal, option 1). |
 | 2026-11-13 | Rank-deficient OLS designs: no identity claim for arbitrary learners; coefficients are not unique and predictions off the training dependency depend on the solver; parity tests reproduce `lm.fit`'s column-order aliasing (Python test-only `AliasingOLS`), not merely a rank decision (`docs/parity/rank_deficiency.md`). |
 

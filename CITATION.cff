@@ -9,7 +9,9 @@ type: software
 version: 0.1.0
 license: MIT
 repository-code: "https://github.com/dsc-chiba-u/sharedimp-r"
+repository-artifact: "https://CRAN.R-project.org/package=sharedimp"
 url: "https://github.com/dsc-chiba-u/sharedimp-r"
+date-released: "2026-12-08"
 abstract: >-
   A resampling-based R implementation of the linear-regression variant of
   ultra-marginal feature importance (UMFI-LR). For each anchor feature the

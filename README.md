@@ -1,6 +1,7 @@
 # sharedimp
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/sharedimp)](https://CRAN.R-project.org/package=sharedimp)
 [![R-CMD-check](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/R-CMD-check.yaml)
 [![DockerHub/GHCR](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/build_test_push.yml/badge.svg)](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/build_test_push.yml)
 [![GHCR](https://img.shields.io/badge/ghcr.io-dsc--chiba--u%2Fsharedimp--r-blue?logo=docker)](https://github.com/dsc-chiba-u/sharedimp-r/pkgs/container/sharedimp-r)
@@ -31,6 +32,14 @@ safe and convenient:
 - **per-fold results** are always retained.
 
 ## Installation
+
+From CRAN (version 0.1.0, published 2026-12-08):
+
+```r
+install.packages("sharedimp")
+```
+
+Development version from GitHub:
 
 ```r
 # install.packages("pak")
