@@ -107,12 +107,19 @@ jobs:
             ${{ env.GHCR_IMAGE }}
             ${{ env.DOCKERHUB_IMAGE }}
           # - short commit SHA on every build
-          # - `latest` only on the default branch (main)
-          # - semantic version tags when a `vX.Y.Z` tag is pushed
+          # - `latest` only on pushes to main. Compared against the ref
+          #   explicitly: `{{is_default_branch}}` is also true for a tag that
+          #   points at the tip of main (metadata-action issue 379), which is
+          #   how the v0.1.0 run of 2026-12-08 published `latest`.
+          # - semantic version tags when a `vX.Y.Z` tag is pushed; the flavor
+          #   `latest=false` stops metadata-action from adding `latest` to
+          #   semver tags on its own (its default is `latest=auto`).
           # - `pr-N` for pull requests (built, never pushed)
+          flavor: |
+            latest=false
           tags: |
             type=sha,prefix=,format=short
-            type=raw,value=latest,enable={{is_default_branch}}
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}
             type=ref,event=pr

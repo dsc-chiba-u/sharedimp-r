@@ -1,7 +1,8 @@
 # sharedimp-r — work log and TODO
 
-Last updated: 2026-12-08 (sharedimp 0.1.0 published on CRAN; Python state
-`c082026` as last observed on 2026-11-13). This file records what has
+Last updated: 2026-12-08 (sharedimp 0.1.0 published on CRAN; Python repo
+observed read-only at `9359f1c`: 0.1.0 released on PyPI, Zenodo DOIs added,
+reconciliation closed in `bacc5d8`; its state is not re-verified here). This file records what has
 been done, what was verified and how, and what remains, across the three
 sibling repositories. The algorithm itself is specified in
 `docs/specification.md`; this file is about project state.
@@ -100,6 +101,18 @@ sibling repositories. The algorithm itself is specified in
       `0fddcba` on 2026-12-08; `DESCRIPTION` bumped to `0.1.0.9000`; README
       CRAN badge and `install.packages("sharedimp")`; `CITATION.cff`
       `repository-artifact` and `date-released`.
+- [x] Docker: the `v0.1.0` tag run (2026-12-08) published `0.1.0`, `0.1`,
+      `0fddcba` **and `latest`** to both registries, against the documented
+      policy (`latest` only from `main`). Cause: metadata-action's default
+      flavor `latest=auto` adds `latest` to semver tags, and
+      `{{is_default_branch}}` is true for a tag at the tip of `main`. Harmless
+      here (`latest` already pointed at the same commit), fixed in the
+      workflow with `flavor: latest=false` and an explicit
+      `github.ref == 'refs/heads/main'` test. The fix is verified only for the
+      `main` path (next run); the tag path is verified at the next `vX.Y.Z`
+      tag. The Python workflow (checked read-only at `9359f1c`) already has
+      `latest=false` but still uses `{{is_default_branch}}`, so a tag at the
+      tip of its `main` would also publish `latest`; for its maintainers.
 - [ ] Watch https://cran.r-project.org/web/checks/check_results_sharedimp.html
       for the remaining flavours (Windows, macOS, Solaris-like) over the next
       days.
