@@ -8,6 +8,14 @@ title: "sharedimp: shared predictive importance via fold-internal residualizatio
 type: software
 version: 0.1.0
 license: MIT
+doi: 10.5281/zenodo.24989315
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24989315
+    description: "Concept DOI: all versions (resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.24989316
+    description: "Version 0.1.0"
 repository-code: "https://github.com/dsc-chiba-u/sharedimp-r"
 repository-artifact: "https://CRAN.R-project.org/package=sharedimp"
 url: "https://github.com/dsc-chiba-u/sharedimp-r"

@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/sharedimp)](https://CRAN.R-project.org/package=sharedimp)
+[![DOI](https://zenodo.org/badge/1455259767.svg)](https://doi.org/10.5281/zenodo.24989315)
 [![R-CMD-check](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/R-CMD-check.yaml)
 [![DockerHub/GHCR](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/build_test_push.yml/badge.svg)](https://github.com/dsc-chiba-u/sharedimp-r/actions/workflows/build_test_push.yml)
 [![GHCR](https://img.shields.io/badge/ghcr.io-dsc--chiba--u%2Fsharedimp--r-blue?logo=docker)](https://github.com/dsc-chiba-u/sharedimp-r/pkgs/container/sharedimp-r)
@@ -158,6 +159,16 @@ Importance: Learning from Data with Causal Guarantees. *Proceedings of the
 26th International Conference on Artificial Intelligence and Statistics
 (AISTATS)*, PMLR 206:10782–10814.
 <https://proceedings.mlr.press/v206/janssen23a.html>
+
+## Citation
+
+sharedimp implements the method above and does not claim a new importance
+measure; please cite the UMFI paper for the quantity computed. The software
+itself is archived on Zenodo. To refer to the implementation, use
+[10.5281/zenodo.24989315](https://doi.org/10.5281/zenodo.24989315) (all
+versions) or the DOI of the version you used
+(0.1.0: [10.5281/zenodo.24989316](https://doi.org/10.5281/zenodo.24989316)).
+`CITATION.cff` in the repository carries the same metadata.
 
 ## License
 

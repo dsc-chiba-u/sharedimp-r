@@ -118,8 +118,12 @@ sibling repositories. The algorithm itself is specified in
       days.
 - [ ] Add the SoftwareX DOI to `CITATION.cff`, `DESCRIPTION` (`Description`
       / `URL`) and README **only after** publication.
-- [ ] Optional: GitHub Release for `v0.1.0` with the CRAN tarball attached
-      (`../sharedimp_0.1.0.tar.gz`); not created yet.
+- [x] GitHub Release `v0.1.0` created 2026-12-09 (UTC 2026-12-08 23:46) with
+      the CRAN tarball attached; Zenodo (GitHub integration switched on by the
+      owner) archived it: version DOI 10.5281/zenodo.24989316, concept DOI
+      10.5281/zenodo.24989315 (creator Tsuyuzaki, Koki; MIT; title from
+      CITATION.cff). Recorded in `CITATION.cff` and README, same layout as
+      the Python repository (10.5281/zenodo.24220839 / .24220840).
 - [ ] Keep `docs/specification.md` as the single source of truth; any change
       must be mirrored in `sharedimp-py` (never edit that repo from here).
 
@@ -165,8 +169,9 @@ separate commit there (not done from here).
       importance method, no causal/conditional claims, no inference.
 - [ ] Figures/tables from `sharedimp-experiments`; the parity numbers from
       `docs/specification.md` Section 15.
-- [ ] Zenodo DOIs for both packages at the version used in the paper; add
-      them to the CITATION files afterwards.
+- [x] Zenodo DOIs for both packages at 0.1.0 (R: 10.5281/zenodo.24989316;
+      Python: 10.5281/zenodo.24220840), recorded in both CITATION files.
+      Mint a new version DOI if the paper ends up using a later release.
 
 ## 6. Decisions taken (with dates)
 
