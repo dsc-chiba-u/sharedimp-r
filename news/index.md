@@ -1,8 +1,13 @@
 # Changelog
 
+## sharedimp (development version)
+
 ## sharedimp 0.1.0
 
 CRAN release: 2026-12-08
+
+CRAN release 2026-12-08
+(<https://CRAN.R-project.org/package=sharedimp>).
 
 Initial release, following the common R/Python specification v0.1
 (`docs/specification.md`, reconciled with `sharedimp-py` on 2026-11-13).

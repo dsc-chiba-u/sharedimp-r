@@ -27,6 +27,15 @@ one safe and convenient:
 
 ## Installation
 
+From CRAN (version 0.1.0, published 2026-12-08):
+
+``` r
+
+install.packages("sharedimp")
+```
+
+Development version from GitHub:
+
 ``` r
 
 # install.packages("pak")
@@ -152,6 +161,17 @@ Importance: Learning from Data with Causal Guarantees. *Proceedings of
 the 26th International Conference on Artificial Intelligence and
 Statistics (AISTATS)*, PMLR 206:10782–10814.
 <https://proceedings.mlr.press/v206/janssen23a.html>
+
+## Citation
+
+sharedimp implements the method above and does not claim a new
+importance measure; please cite the UMFI paper for the quantity
+computed. The software itself is archived on Zenodo. To refer to the
+implementation, use
+[10.5281/zenodo.24989315](https://doi.org/10.5281/zenodo.24989315) (all
+versions) or the DOI of the version you used (0.1.0:
+[10.5281/zenodo.24989316](https://doi.org/10.5281/zenodo.24989316)).
+`CITATION.cff` in the repository carries the same metadata.
 
 ## License
 

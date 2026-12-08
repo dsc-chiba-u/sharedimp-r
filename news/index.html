@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">sharedimp</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -30,11 +30,15 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/dsc-chiba-u/sharedimp-r/blob/v0.1.0/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/dsc-chiba-u/sharedimp-r/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
     <div class="section level2">
+<h2 class="pkg-version" data-toc-text="development version" id="sharedimp-development-version">sharedimp (development version)<a class="anchor" aria-label="anchor" href="#sharedimp-development-version"></a></h2>
+</div>
+    <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.1.0" id="sharedimp-010">sharedimp 0.1.0<a class="anchor" aria-label="anchor" href="#sharedimp-010"></a></h2><p class="text-muted">CRAN release: 2026-12-08</p>
+<p>CRAN release 2026-12-08 (<a href="https://CRAN.R-project.org/package=sharedimp" class="external-link uri">https://CRAN.R-project.org/package=sharedimp</a>).</p>
 <p>Initial release, following the common R/Python specification v0.1 (<code>docs/specification.md</code>, reconciled with <code>sharedimp-py</code> on 2026-11-13).</p>
 <ul><li>
 <code><a href="../reference/shared_importance.html">shared_importance()</a></code>: UMFI-LR with fold-internal residualization, paired full/reduced out-of-sample evaluation, scores oriented greater-is-better, <code>importance = score_full - score_reduced</code>, no truncation of negative values, per-split results, reproducible <code>seed</code>.</li>
@@ -47,7 +51,8 @@
 <li>Cross-language verification record in <code>docs/parity/</code>; comparison with the reference implementation in <code>docs/umfi_comparison.md</code>.</li>
 <li>Docker image (<code>Dockerfile</code>, <code>rocker/r-ver</code> base) published to <code>ghcr.io/dsc-chiba-u/sharedimp-r</code> and <code>koki/sharedimp-r</code> by <code>.github/workflows/build_test_push.yml</code>; the build runs the test suite and <code>docker/smoke-test.R</code>.</li>
 </ul></div>
-  </main></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">
